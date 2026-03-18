@@ -30,7 +30,7 @@ pygame.mixer.music.set_volume(volume)
 # Appearance
 ctk.set_appearance_mode("light")
 ctk.set_default_color_theme("green")
-
+#testing git and github integration
 app = ctk.CTk()
 app.geometry("1400x800")
 app.title("Gbedu Music Player")
